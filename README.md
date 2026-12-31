@@ -4,7 +4,7 @@
 
 ## Live Application
 
-**Visit Blogsy:** https://react-appwrite-blog-application-i25.vercel.app/
+**Visit Blogsy:** https://react-appwrite-blog-application.vercel.app/
 
 Blogsy is a full-stack blogging platform developed as a hands-on project after learning React. The primary goal of this project was to apply React concepts in a practical environment and understand how different technologies work together to build a functional web application.
 
